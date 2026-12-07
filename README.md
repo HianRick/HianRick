@@ -66,12 +66,9 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=HianRick&show_icons=true&include_all_commits=true&count_private=true&theme=radical&hide_border=true" alt="Estatísticas" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HianRick&layout=compact&langs_count=8&theme=radical&hide_border=true" alt="Linguagens mais usadas" />
-
 <img src="https://streak-stats.demolab.com?user=HianRick&theme=radical&hide_border=true&locale=pt_BR" alt="Sequência de commits" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=HianRick&theme=react-dark&hide_border=true&area=true" alt="Gráfico de contribuições" />
+<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Contribuições em 3D" />
 
 </div>
 
